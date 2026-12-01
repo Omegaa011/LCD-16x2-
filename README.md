@@ -4,7 +4,7 @@ Prueba de contador en Tinkercad utilizando programación en C.
 
 ---
 
-## 🇪🇸 Español
+## Español
 
 ### 🛠️ Instrucciones de uso
 1. En el buscador de componentes de **Tinkercad**, busca `"LCD"`.
@@ -14,7 +14,7 @@ Prueba de contador en Tinkercad utilizando programación en C.
 
 ---
 
-## 🇬🇧 English
+## English
 
 ### 🛠️ Setup Instructions
 1. In the **Tinkercad** component search bar, look for `"LCD"`.
